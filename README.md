@@ -4,6 +4,28 @@ A stronger OpenSpec workflow that keeps the default `/opsx:*` command surface,
 adds superpowers-grade planning and execution discipline, and still degrades
 gracefully when those capabilities are unavailable.
 
+Repository:
+
+- OpenSpec: `https://github.com/Fission-AI/OpenSpec`
+- superpowers: `https://github.com/obra/superpowers`
+
+## Requirements
+
+This workflow assumes two layers:
+
+- `OpenSpec` is required.
+  It provides the change lifecycle, artifact graph, and `/opsx:*` command surface.
+- `superpowers` is required for the full instruction-bridge experience.
+  It provides the preferred skills used by this workflow during planning,
+  apply, debugging, review, and verification.
+
+Important nuance:
+
+- If you only copy the schema and templates, the workflow still works in
+  `schema-only` mode.
+- If you want the workflow to actually invoke the preferred superpowers skills,
+  your agent or runtime must have `superpowers` available.
+
 ## Why This Exists
 
 Default `spec-driven` is intentionally light. That is usually good, but on
@@ -17,6 +39,11 @@ cross-cutting or high-risk work teams often need more structure:
 
 This project packages those behaviors into a reusable OpenSpec schema without
 changing the default OpenSpec command surface.
+
+The model is simple:
+
+- `OpenSpec` owns the control plane
+- `superpowers` upgrades the working discipline
 
 ## Core Selling Points
 
@@ -65,6 +92,9 @@ If a preferred superpowers capability is unavailable, the workflow falls back
 to the same artifact paths and structure. You do not lose artifact continuity,
 and the workflow does not stall just because a runtime capability is missing.
 
+That fallback matters, but the full intended experience assumes both
+`OpenSpec` and `superpowers`.
+
 ### Stronger than default `spec-driven`, safer than patching skills
 
 This workflow gives you:
@@ -112,6 +142,13 @@ Key contract:
 
 ## Quick Start
 
+Clone:
+
+```bash
+git clone https://github.com/Veath/openspec-spec-driven-superpowers.git
+cd openspec-spec-driven-superpowers
+```
+
 1. Copy [`schemas/spec-driven-superpowers`](schemas/spec-driven-superpowers) into your repository's OpenSpec schema directory.
 2. Copy or adapt:
    - [`profiles/config.spec-driven.yaml.example`](profiles/config.spec-driven.yaml.example)
@@ -131,6 +168,8 @@ Key contract:
 
 5. Keep your live `openspec/config.yaml` conservative by default, and use
    change-level schema selection or temporary profile switches when needed.
+6. Ensure the target agent or runtime can access the `superpowers` skill set if
+   you want instruction-bridge execution rather than schema-only fallback.
 
 If you want a concrete starting point, see
 [`examples/basic-adoption`](examples/basic-adoption).

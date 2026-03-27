@@ -15,4 +15,10 @@ behavior through:
 - companion-file conventions for `brainstorm.md` and `verification.md`
 - instruction-level preference for compatible superpowers skills
 
+Dependency model:
+
+- OpenSpec is required because this schema assumes the OpenSpec artifact and command model.
+- superpowers is required for full instruction-bridge behavior.
+- without superpowers, the schema still works in stronger fallback-oriented `schema-only` mode.
+
 See the repository root docs for adoption and mode guidance.
