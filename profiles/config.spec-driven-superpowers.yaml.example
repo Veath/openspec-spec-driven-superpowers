@@ -1,0 +1,23 @@
+schema: spec-driven-superpowers
+
+context: |
+  Replace this block with repository-specific context.
+  Add only the extra workflow context you want when the stronger schema is the live default.
+  review.md is the readiness gate; tasks.md is the coarse-grained source of truth; plan.md is the execution driver.
+  verification.md is an optional retained-evidence companion file at openspec/changes/<change>/verification.md.
+
+rules:
+  proposal:
+    - Replace with repository-specific proposal rules
+  specs:
+    - Replace with repository-specific spec rules
+  design:
+    - Replace with repository-specific design rules
+  tasks:
+    - Replace with repository-specific task rules
+  review:
+    - Set Readiness Decision explicitly: blocked, ready with conditions, or ready
+    - Map high-priority Validation Focus items to concrete execution or verification steps
+  plan:
+    - Treat plan.md as the apply-time execution driver; tasks.md remains the coarse-grained source of truth
+    - Every execution block should declare explicit Covers mappings back to tasks.md

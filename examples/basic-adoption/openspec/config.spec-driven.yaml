@@ -1,0 +1,14 @@
+schema: spec-driven
+
+context: |
+  Replace this with repository-specific baseline context.
+
+rules:
+  proposal:
+    - Replace with repository-specific proposal rules
+  specs:
+    - Replace with repository-specific spec rules
+  design:
+    - Replace with repository-specific design rules
+  tasks:
+    - Replace with repository-specific task rules

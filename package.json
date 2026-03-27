@@ -1,0 +1,11 @@
+{
+  "name": "openspec-spec-driven-superpowers",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "openspec:profile": "node scripts/switch-openspec-config.mjs",
+    "openspec:profile:spec-driven": "node scripts/switch-openspec-config.mjs spec-driven",
+    "openspec:profile:spec-driven-superpowers": "node scripts/switch-openspec-config.mjs spec-driven-superpowers"
+  }
+}

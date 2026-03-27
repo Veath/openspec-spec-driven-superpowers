@@ -1,0 +1,15 @@
+schema: spec-driven
+
+context: |
+  Replace this with repository-specific baseline context.
+  Keep this file conservative by default unless the stronger workflow is the intended repository-wide default.
+
+rules:
+  proposal:
+    - Replace with repository-specific proposal rules
+  specs:
+    - Replace with repository-specific spec rules
+  design:
+    - Replace with repository-specific design rules
+  tasks:
+    - Replace with repository-specific task rules

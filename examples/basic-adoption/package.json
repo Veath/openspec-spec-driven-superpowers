@@ -1,0 +1,9 @@
+{
+  "name": "basic-adoption-example",
+  "private": true,
+  "scripts": {
+    "openspec:profile": "node scripts/switch-openspec-config.mjs",
+    "openspec:profile:spec-driven": "node scripts/switch-openspec-config.mjs spec-driven",
+    "openspec:profile:spec-driven-superpowers": "node scripts/switch-openspec-config.mjs spec-driven-superpowers"
+  }
+}
